@@ -1,0 +1,50 @@
+# QuantumTrade
+
+![React](https://img.shields.io/badge/React-18.x-61DAFB?logo=react)
+![Vite](https://img.shields.io/badge/Vite-5.x-646CFF?logo=vite)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.x-38B2AC?logo=tailwind-css)
+
+Professional trading platform with real-time market data and portfolio management.
+
+## ✨ Features
+
+- 💼 **Portfolio Management** - Track your investments
+- 📊 **Market Data** - Real-time stock prices
+- 📈 **Watchlist** - Monitor your favorite stocks
+- 💰 **Trading** - Buy and sell with ease
+- 📉 **Analytics** - Performance insights
+
+## 🚀 Tech Stack
+
+- **React 18** - Modern UI library
+- **Vite** - Lightning-fast build tool
+- **Tailwind CSS** - Utility-first styling
+- **Lucide React** - Beautiful icons
+
+## 📦 Installation
+
+```bash
+npm install
+```
+
+## 🏃 Development
+
+```bash
+npm run dev
+```
+
+Visit `http://localhost:5173` to view the app.
+
+## 🏗️ Build
+
+```bash
+npm run build
+```
+
+## 📄 License
+
+MIT
+
+---
+
+Built with ❤️ using React + Vite
